@@ -5,21 +5,21 @@
 class Ctw < Formula
   desc "Command-line toolkit for Twitter v2 API"
   homepage "https://github.com/0dayfall/ctw"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/0dayfall/ctw/releases/download/v0.1.1/ctw_0.1.1_Darwin_x86_64.tar.gz"
-      sha256 "7bdad1a2a1d3fa2b0e110a27195a61114fe7e94e48d70f996058d2588b4569e2"
+      url "https://github.com/0dayfall/ctw/releases/download/v0.1.2/ctw_0.1.2_Darwin_x86_64.tar.gz"
+      sha256 "1a26db057cd333e0ba7e49fc7d183952b3457ba3fddb246253345be61feaf209"
 
       def install
         bin.install "ctw"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/0dayfall/ctw/releases/download/v0.1.1/ctw_0.1.1_Darwin_arm64.tar.gz"
-      sha256 "b02d5b3a1c37f52e6f5a59ea5c2c9e6f1759d1281e60e035616fd95445e1065c"
+      url "https://github.com/0dayfall/ctw/releases/download/v0.1.2/ctw_0.1.2_Darwin_arm64.tar.gz"
+      sha256 "7603aacf832e6a9e679d4407b354a0621f276d1e2917cdaefb2055c5877eedb9"
 
       def install
         bin.install "ctw"
@@ -29,15 +29,15 @@ class Ctw < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/0dayfall/ctw/releases/download/v0.1.1/ctw_0.1.1_Linux_x86_64.tar.gz"
-      sha256 "7513b2187254ee0e36272ea4b1bf42ec3fb95d01109020e1be4b87e999fbaa62"
+      url "https://github.com/0dayfall/ctw/releases/download/v0.1.2/ctw_0.1.2_Linux_x86_64.tar.gz"
+      sha256 "7c86fe764e4fa9b36cb13a2a050f64292ecbf6117b304e4241c034fa9533fd68"
       def install
         bin.install "ctw"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/0dayfall/ctw/releases/download/v0.1.1/ctw_0.1.1_Linux_arm64.tar.gz"
-      sha256 "4ff9d37443d44b974be5e408dbc3822ab618b5d1e69bafa50375ede7795caca8"
+      url "https://github.com/0dayfall/ctw/releases/download/v0.1.2/ctw_0.1.2_Linux_arm64.tar.gz"
+      sha256 "593a9c499cbf2aadafd1ac06e47ac7a15b1df0aa0190a6a52fefc2417f191194"
       def install
         bin.install "ctw"
       end
